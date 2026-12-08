@@ -1,0 +1,46 @@
+
+{
+  "title": "Machine Learning Knowledge Base",
+  "concepts": [
+    {
+      "name": "Machine Learning",
+      "description": "Machine Learning is a branch of artificial intelligence that enables computers to learn patterns from data and make predictions without being explicitly programmed.",
+      "prerequisites": []
+    },
+    {
+      "name": "Supervised Learning",
+      "description": "Supervised learning is a machine learning approach that trains models using labeled datasets containing input features and known output labels.",
+      "prerequisites": ["Machine Learning"]
+    },
+    {
+      "name": "Unsupervised Learning",
+      "description": "Unsupervised learning uses unlabeled data to discover hidden patterns, structures, and groups in datasets.",
+      "prerequisites": ["Machine Learning"]
+    },
+    {
+      "name": "Classification",
+      "description": "Classification is a supervised learning task that predicts discrete categories or class labels using algorithms such as decision trees and logistic regression.",
+      "prerequisites": ["Supervised Learning"]
+    },
+    {
+      "name": "Regression",
+      "description": "Regression is a supervised learning task that predicts continuous numerical values using relationships between input features and target variables.",
+      "prerequisites": ["Supervised Learning"]
+    },
+    {
+      "name": "Decision Tree",
+      "description": "A decision tree is a supervised machine learning algorithm that makes predictions using a tree structure of decision rules, internal nodes, branches, and leaf nodes.",
+      "prerequisites": ["Supervised Learning"]
+    },
+    {
+      "name": "Random Forest",
+      "description": "Random Forest is an ensemble learning algorithm that combines multiple decision trees and aggregates their predictions to improve accuracy and reduce overfitting.",
+      "prerequisites": ["Decision Tree"]
+    },
+    {
+      "name": "Model Evaluation",
+      "description": "Model evaluation measures the performance of a trained machine learning model using metrics such as accuracy, precision, recall, F1 score, MAE, and RMSE.",
+      "prerequisites": ["Machine Learning"]
+    }
+  ]
+}
