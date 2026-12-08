@@ -1,7 +1,14 @@
 
 import spacy
 
-nlp = spacy.load("en_core_web_sm")
+# Load the English NLP model
+try:
+    nlp = spacy.load("en_core_web_sm")
+except OSError:
+    raise RuntimeError(
+        "spaCy English model is missing. "
+        "Install en_core_web_sm using requirements.txt."
+    )
 
 
 def extract_concepts(text):
